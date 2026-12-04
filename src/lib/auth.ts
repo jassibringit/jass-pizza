@@ -20,6 +20,9 @@ export const auth = betterAuth({
     disableSignUp: true,
   },
 
+  // Sites allowed to log in, besides BETTER_AUTH_URL.
+  trustedOrigins: ["https://www.jasspizza.ca", "https://jasspizza.ca", "https://jass-pizza.vercel.app"],
+
   // Lets Server Actions set the login cookie. Must stay the LAST plugin.
   plugins: [nextCookies()],
 });
